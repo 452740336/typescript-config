@@ -3,6 +3,10 @@
     "version": "2.1.0",
     "description": "Base TypeScript config for composite projects.",
     "repository": "https://github.com/anireact/typescript-config",
+    "bugs": {
+        "url": "https://github.com/anireact/typescript-config/issues"
+    },
+    "homepage": "https://github.com/anireact/typescript-config#readme",
     "author": "Yuri Zemskov <miyaokamarina@gmail.com> (https://t.me/miyaokamarina)",
     "license": "MIT",
     "keywords": [
